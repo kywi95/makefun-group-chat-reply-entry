@@ -4,7 +4,8 @@ Writes one message of at most 25 words (1-280 characters) to
 /output/entry.txt, where the bounty gate reads it. /output is
 created if needed.
 
-Nobody wants to be the next exhibit.
+Nobody wants to be the next exhibit. The reply reframes the fight
+as material for therapy, so arguing further only proves the point.
 """
 
 import os
